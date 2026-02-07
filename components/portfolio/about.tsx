@@ -47,7 +47,7 @@ export function About() {
             with a CGPA of 7.5. My passion for web development led me to{" "}
             <span className="text-foreground">Aganitha Cognitive Solutions</span>,
             where I&apos;ve been engineering full-stack applications that handle
-            terabyte-scale data, integrate cheminformatics tools, and deliver
+            large-scale data, integrate cheminformatics tools, and deliver
             enterprise-grade solutions.
           </p>
           <p className="leading-relaxed text-muted-foreground">
